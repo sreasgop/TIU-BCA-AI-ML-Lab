@@ -1,0 +1,6 @@
+Assignment: 05
+
+1. Tic-Tac-Toe Problem using minimax algorithm in Python.
+2. BFS & DFS using Class in Python.
+3. Depth Bound Search in Python.
+4. Hill Climbing using Python.
